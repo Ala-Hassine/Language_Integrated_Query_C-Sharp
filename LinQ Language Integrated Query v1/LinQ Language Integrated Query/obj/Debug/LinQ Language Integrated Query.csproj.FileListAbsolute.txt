@@ -1,0 +1,8 @@
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\bin\Debug\LinQ Language Integrated Query.exe
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\bin\Debug\LinQ Language Integrated Query.pdb
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\obj\Debug\LinQ Language Integrated Query.csprojResolveAssemblyReference.cache
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\obj\Debug\LinQ_Language_Integrated_Query.Form1.resources
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\obj\Debug\LinQ_Language_Integrated_Query.Properties.Resources.resources
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\obj\Debug\LinQ Language Integrated Query.csproj.GenerateResource.Cache
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\obj\Debug\LinQ Language Integrated Query.exe
+C:\Users\aala\documents\visual studio 2015\Projects\LinQ Language Integrated Query\LinQ Language Integrated Query\obj\Debug\LinQ Language Integrated Query.pdb
